@@ -1,7 +1,9 @@
 import {useState} from "react";
 
 const FunctionalComponentWithState = () => {
+
   const [count, setCount] = useState(0);
+  // const [item, setItem] = useState<Item[]>([]);     // example
 
   const increaseCount = () => {
     setCount(count + 1);
