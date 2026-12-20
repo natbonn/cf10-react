@@ -7,10 +7,10 @@ interface CardProps {
 const Card = ({title, description, children}: CardProps) => {
     return (
         <>
-            <div className="mx-auto my-12 max-w-md rounded-lg border border-black bg-white p-6">
+            <div className="mx-auto my-12 max-w-md rounded-lg border border-black bg-white p-6 mt-40">
                 <h2 className="mb-2 text-lg font-bold text-black">{title}</h2>
-                <div className="text-red mt-4">{children}</div>
                 <p>{description}</p>
+                <div className="text-red mt-4">{children}</div>
             </div>
         </>
     )
