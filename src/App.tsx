@@ -11,6 +11,7 @@ import FunctionalComponentWithState from "@/components/FunctionalComponentWithSt
 import ClassComponentWithState from "@/components/ClassComponentWithState.tsx";
 import Counter from "@/components/Counter.tsx";
 import CounterWithMoreStates from "@/components/CounterWithMoreStates.tsx";
+import CounterAdvanced from "@/components/CounterAdvanced.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -52,11 +53,9 @@ function App() {
                 {/*<br/>*/}
                 {/*<ClassComponentWithState/>*/}
                 {/*<Counter/>*/}
-                <CounterWithMoreStates/>
+                {/*<CounterWithMoreStates/>*/}
+                <CounterAdvanced/>
               </Card>
-
-
-
             </LayoutWithTitle>
             {/*</Layout>*/}
         </>
