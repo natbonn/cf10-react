@@ -18,6 +18,7 @@ import {useContext} from "react";
 import CounterAdvancedWithCustomHook from "@/components/CounterAdvancedWithCustomHook.tsx";
 import NameChangerWithEffect from "@/components/NameChangerWithEffect.tsx";
 import Timer from "@/components/Timer.tsx";
+import CountDown from "@/components/CountDown.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -65,7 +66,8 @@ function App() {
                 {/*<StateWithArray/>*/}
                 {/*<CounterAdvancedWithCustomHook/>*/}
                 {/*<NameChangerWithEffect/>*/}
-                <Timer/>
+                {/*<Timer/>*/}
+                <CountDown/>
               </Card>
             </LayoutWithTitle>
             {/*</Layout>*/}
