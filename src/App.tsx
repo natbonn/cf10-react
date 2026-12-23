@@ -19,6 +19,7 @@ import CounterAdvancedWithCustomHook from "@/components/CounterAdvancedWithCusto
 import NameChangerWithEffect from "@/components/NameChangerWithEffect.tsx";
 import Timer from "@/components/Timer.tsx";
 import CountDown from "@/components/CountDown.tsx";
+import OnlineStatus from "@/components/OnlineStatus.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -67,7 +68,8 @@ function App() {
                 {/*<CounterAdvancedWithCustomHook/>*/}
                 {/*<NameChangerWithEffect/>*/}
                 {/*<Timer/>*/}
-                <CountDown/>
+                {/*<CountDown/>*/}
+                <OnlineStatus/>
               </Card>
             </LayoutWithTitle>
             {/*</Layout>*/}
