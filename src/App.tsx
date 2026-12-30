@@ -23,6 +23,7 @@ import OnlineStatus from "@/components/OnlineStatus.tsx";
 import AutoRedirect from "@/components/AutoRedirect.tsx";
 import WindowsSize from "@/components/WindowsSize.tsx";
 import FocusInput from "@/components/FocusInput.tsx";
+import CounterWithRef from "@/components/CounterWithRef.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -57,7 +58,7 @@ function App() {
                 {/*</Card>*/}
                 {/*<UserList/>*/}
 
-              <Card title="">
+              {/*<Card title="">*/}
                 {/*<CounterWithoutState/>*/}
                 {/*<br/>*/}
                 {/*<FunctionalComponentWithState/>*/}
@@ -76,8 +77,17 @@ function App() {
                 {/*<AutoRedirect/>*/}
                 {/*<WindowsSize/>*/}
 
-                <FocusInput/>
-              </Card>
+
+              {/*</Card>*/}
+
+            {/*<FocusInput/>*/}
+
+              <CounterWithRef/>
+
+
+
+
+
             </LayoutWithTitle>
             {/*</Layout>*/}
         </>
