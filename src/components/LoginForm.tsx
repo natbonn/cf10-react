@@ -17,11 +17,10 @@ const LoginForm = () => {
   const handleFocus = () => {
     emailRef.current?.focus();
   }
-
   return (
       <>
         <div className="text-center space-x-4 mt-24">
-          <CustomInput/>
+          <CustomInput placeholder="Email" ref={emailRef}/>
           <button
               onClick={handleFocus}
               className="bg-cf-dark-gray text-white py-2 px-4"
