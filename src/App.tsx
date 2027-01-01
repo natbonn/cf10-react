@@ -28,6 +28,7 @@ import StopWatch from "@/components/StopWatch.tsx";
 import ChatBot from "@/components/ChatBot.tsx";
 import LoginForm from "@/components/LoginForm.tsx";
 import PreviousValue from "@/components/PreviousValue.tsx";
+import MultifieldFormWithReactHook from "@/components/MultifieldFormWithReactHook.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -90,7 +91,8 @@ function App() {
               {/*<StopWatch/>*/}
               {/*<ChatBot/>*/}
               {/*<LoginForm/>*/}
-              <PreviousValue/>
+              {/*<PreviousValue/>*/}
+              <MultifieldFormWithReactHook/>
 
 
 
